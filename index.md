@@ -51,21 +51,21 @@ Generates timestamps for the Tested podcast This is Only a Test by listening for
 Rowan U provides information for all aspects of your college experience at Rowan University, from before you apply through graduation.
 
 <a href="https://www.amazon.com/dp/B07NL774CX">
-  <img loading="lazy" decoding="async" src="/assets/alexa_logo.webp" alt="Alexa" style="
+  <img loading="lazy" decoding="async" src="/assets/alexa_logo.webp" alt="Just ask Amazon Alexa badge" style="
     aspect-ratio: auto 302 / 75;
     width: 200px;
     max-width: 49%;
 ">
 </a>
 <a href="https://assistant.google.com/services/a/uid/00000077a098d815">
-  <img loading="lazy" decoding="async" src="/assets/google_assistant_logo.webp" alt="Google" style="
+  <img loading="lazy" decoding="async" src="/assets/google_assistant_logo.webp" alt="Works with the Google Assistant badge" style="
     aspect-ratio: auto 248 / 70;
     width: 200px;
     max-width: 49%;
 ">
 </a>
 
-<img loading="lazy" decoding="async" width="49%" alt="Sports" style="aspect-ratio: auto 1080 / 1849;" src="/assets/rowanu_sports.webp"><img loading="lazy" decoding="async" width="49%" alt="Food" style="aspect-ratio: auto 1080 / 1860;" src="/assets/rowanu_food.webp">
+<img loading="lazy" decoding="async" width="49%" alt="Rowan U on Alexa listing upcoming baseball and softball games" style="aspect-ratio: auto 1080 / 1849;" src="/assets/rowanu_sports.webp"><img loading="lazy" decoding="async" width="49%" alt="Rowan U on Google Assistant suggesting a free pancake breakfast" style="aspect-ratio: auto 1080 / 1860;" src="/assets/rowanu_food.webp">
 
 ---
 
@@ -79,10 +79,19 @@ Control your computer with your mind... and by moving your head! Winner of the 2
 ## [Dino AI](https://github.com/TylerCarberry/DinoAI)
 Developed an AI that learns to play the Chrome Dino Game by using a genetic algorithm.
 
-<video autoplay loop muted playsinline width="100%">
+<video id="dino" autoplay loop muted playsinline width="100%">
   <source src="/assets/dino.webm" type="video/webm">
   <source src="/assets/dino.mp4" type="video/mp4">
 </video>
+<script>
+  // With reduced motion, don't autoplay; play/pause on click instead
+  var dino = document.getElementById("dino");
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    dino.autoplay = false;
+    dino.pause();
+    dino.onclick = function () { dino.paused ? dino.play() : dino.pause(); };
+  }
+</script>
 
 ---
 
