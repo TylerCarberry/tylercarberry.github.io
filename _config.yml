@@ -1,4 +1,5 @@
-remote_theme: BDHU/minimalist
+# Pinned: later theme commits use Sass @use, which the GitHub Pages Jekyll 3 build cannot compile
+remote_theme: BDHU/minimalist@f19d6a6ef015ba93c5aee9ce80339e4959b0ffa7
 title: Tyler Carberry
 url: https://tylercarberry.com
 description: Android Developer
